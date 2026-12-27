@@ -19,5 +19,4 @@
 
 ## Лицензии
 
-- Фоны: [David Revoy](https://www.peppercarrot.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ru), картинки обрезаны
 - Блокировщик рекламы: [adblock-rust](https://github.com/brave/adblock-rust), [MPL 2.0](https://www.mozilla.org/MPL/2.0/), без изменений
